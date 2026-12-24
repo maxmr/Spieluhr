@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="widmung" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spieluhr</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maxmr.github.io/Spieluhr/">
+<meta property="og:image" content="https://maxmr.github.io/Spieluhr/foto.jpg">
+<meta property="og:title" content="Eine Schneekugel für dich">
+<meta property="og:description" content="Dreh am Schlüssel, dann spielt sie.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='13' r='11' fill='%2389a8d8'/%3E%3Cpath d='M16 5l5 8h-3l4 7H10l4-7h-3z' fill='%23234d36'/%3E%3Cpath d='M6 23h20l2 7H4z' fill='%23714022'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/stil.css">
+</head>
+<body>
+<canvas id="bild" aria-label="Schneekugel mit Winterdorf auf einer mechanischen Spieluhr"></canvas>
+<div id="vorhang"></div>
+<p id="hinweis" role="status">Dreh am Schlüssel</p>
+<nav id="leiste" aria-label="Spieluhr bedienen">
+  <div id="walzen" role="radiogroup" aria-label="Walze einlegen"></div>
+  <div id="griffe">
+    <button id="aufziehen"><span>Aufziehen</span><i id="feder"><b></b></i></button>
+    <button id="schuetteln">Schütteln</button>
+    <button id="kerze" aria-pressed="true">Kerze</button>
+    <button id="blick" title="Blickpunkt wechseln">Blick: <span>Ganz</span></button>
+    <button id="foto">Foto</button>
+    <button id="schenken">Verschenken</button>
+    <button id="aufraeumen" hidden>Aufräumen</button>
+  </div>
+</nav>
+<div id="dunkelkammer" hidden>
+  <p id="belichtung" role="status"></p>
+  <div><button id="speichern">Bild speichern</button><button id="zurueck">Zurück</button></div>
+</div>
+<dialog id="geschenk" aria-labelledby="geschenktitel">
+  <form method="dialog">
+    <h2 id="geschenktitel">Schneekugel verschenken</h2>
+    <label for="widmungsfeld">Gravur auf dem Messingschild</label>
+    <input id="widmungsfeld" maxlength="48" autocomplete="off" placeholder="Für Oma, Weihnachten 2026">
+    <p id="geschenktext"></p>
+    <div><button value="abbruch">Abbrechen</button><button id="sichern" value="sichern">Datei sichern</button><button id="teilen" value="link" hidden>Link teilen</button></div>
+  </form>
+</dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

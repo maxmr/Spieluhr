@@ -1,0 +1,11 @@
+Further sources credited inside these packages:
+
+three-gpu-pathtracer: "Stratified Sampling based on implementation from hoverinc pathtracer"
+(github.com/hoverinc/ray-tracing-renderer, MIT, Copyright (c) 2019 HOVER). The two random
+number generators in this package that are based on Shadertoy examples are not part of the built file.
+three: ACES tone mapping curve by Stephen Hill (github.com/TheRealMJP/BakingLab, MIT,
+Copyright (c) 2016 MJP). The MIT license text is the same as for the packages.
+
+Melodies (all in the public domain): Stille Nacht / Silent Night (Franz Xaver Gruber, 1818),
+O Tannenbaum (traditional), Ihr Kinderlein, kommet (Johann Abraham Peter Schulz, 1794).
+The accompaniments were written for this music box.

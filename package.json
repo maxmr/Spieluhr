@@ -1,0 +1,22 @@
+{
+  "name": "spieluhr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eine Schneekugel auf einer mechanischen Spieluhr",
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "build": "vite build && node -e \"require('fs').copyFileSync('dist/index.html','Spieluhr.html');require('fs').copyFileSync('dist/index.html','docs/index.html');require('fs').copyFileSync('foto.jpg','docs/foto.jpg')\"",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cannon-es": "0.20.0",
+    "three": "0.170.0",
+    "three-gpu-pathtracer": "0.0.23",
+    "three-mesh-bvh": "0.7.8"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
